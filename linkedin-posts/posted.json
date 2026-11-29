@@ -261,6 +261,13 @@
       "notes": [
         "03-prompting-llm-apps/05-parsing-validating-output.md"
       ]
+    },
+    {
+      "day": 38,
+      "date": "2026-11-29",
+      "notes": [
+        "03-prompting-llm-apps/06-conversation-memory.md"
+      ]
     }
   ]
 }
