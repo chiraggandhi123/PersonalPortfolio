@@ -275,6 +275,13 @@
       "notes": [
         "03-prompting-llm-apps/07-building-llm-apps-with-langchain.md"
       ]
+    },
+    {
+      "day": 40,
+      "date": "2026-12-02",
+      "notes": [
+        "03-prompting-llm-apps/08-streamlit-fastapi-front-ends.md"
+      ]
     }
   ]
 }
