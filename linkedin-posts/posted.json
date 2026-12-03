@@ -282,6 +282,13 @@
       "notes": [
         "03-prompting-llm-apps/08-streamlit-fastapi-front-ends.md"
       ]
+    },
+    {
+      "day": 41,
+      "date": "2026-12-03",
+      "notes": [
+        "03-prompting-llm-apps/09-deploying-an-llm-app.md"
+      ]
     }
   ]
 }
