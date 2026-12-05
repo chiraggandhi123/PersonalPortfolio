@@ -296,6 +296,13 @@
       "notes": [
         "03-prompting-llm-apps/10-prompt-injection-basics.md"
       ]
+    },
+    {
+      "day": 43,
+      "date": "2026-12-05",
+      "notes": [
+        "03-prompting-llm-apps/projects/01-resume-genie-ai-career-suite.md"
+      ]
     }
   ]
 }
