@@ -303,6 +303,13 @@
       "notes": [
         "03-prompting-llm-apps/projects/01-resume-genie-ai-career-suite.md"
       ]
+    },
+    {
+      "day": 44,
+      "date": "2026-12-06",
+      "notes": [
+        "03-prompting-llm-apps/projects/02-medical-diagnosis-app.md"
+      ]
     }
   ]
 }
