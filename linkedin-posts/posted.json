@@ -310,6 +310,13 @@
       "notes": [
         "03-prompting-llm-apps/projects/02-medical-diagnosis-app.md"
       ]
+    },
+    {
+      "day": 45,
+      "date": "2026-12-07",
+      "notes": [
+        "03-prompting-llm-apps/projects/03-automated-candidate-interview-eval.md"
+      ]
     }
   ]
 }
