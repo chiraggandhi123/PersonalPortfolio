@@ -317,6 +317,13 @@
       "notes": [
         "03-prompting-llm-apps/projects/03-automated-candidate-interview-eval.md"
       ]
+    },
+    {
+      "day": 46,
+      "date": "2026-12-08",
+      "notes": [
+        "03-prompting-llm-apps/projects/04-gen-ai-clothing-store.md"
+      ]
     }
   ]
 }
