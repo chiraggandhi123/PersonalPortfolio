@@ -345,6 +345,13 @@
       "notes": [
         "04-rag/03-core-components-in-rag.md"
       ]
+    },
+    {
+      "day": 50,
+      "date": "2026-12-13",
+      "notes": [
+        "04-rag/04-vs-code-anaconda-setup.md"
+      ]
     }
   ]
 }
