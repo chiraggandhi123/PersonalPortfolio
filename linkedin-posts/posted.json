@@ -352,6 +352,13 @@
       "notes": [
         "04-rag/04-vs-code-anaconda-setup.md"
       ]
+    },
+    {
+      "day": 51,
+      "date": "2026-12-13",
+      "notes": [
+        "04-rag/05-data-ingestion-parsing.md"
+      ]
     }
   ]
 }
