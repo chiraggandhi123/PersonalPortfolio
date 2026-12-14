@@ -359,6 +359,13 @@
       "notes": [
         "04-rag/05-data-ingestion-parsing.md"
       ]
+    },
+    {
+      "day": 52,
+      "date": "2026-12-15",
+      "notes": [
+        "04-rag/06-vector-embedding-vector-databases.md"
+      ]
     }
   ]
 }
