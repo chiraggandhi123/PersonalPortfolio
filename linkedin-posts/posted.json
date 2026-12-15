@@ -366,6 +366,13 @@
       "notes": [
         "04-rag/06-vector-embedding-vector-databases.md"
       ]
+    },
+    {
+      "day": 53,
+      "date": "2026-12-16",
+      "notes": [
+        "04-rag/07-vector-stores-vector-databases.md"
+      ]
     }
   ]
 }
