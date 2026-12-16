@@ -373,6 +373,13 @@
       "notes": [
         "04-rag/07-vector-stores-vector-databases.md"
       ]
+    },
+    {
+      "day": 54,
+      "date": "2026-12-16",
+      "notes": [
+        "04-rag/08-advanced-chunking-preprocessing.md"
+      ]
     }
   ]
 }
