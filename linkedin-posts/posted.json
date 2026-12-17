@@ -380,6 +380,13 @@
       "notes": [
         "04-rag/08-advanced-chunking-preprocessing.md"
       ]
+    },
+    {
+      "day": 55,
+      "date": "2026-12-17",
+      "notes": [
+        "04-rag/09-hybrid-search-strategies.md"
+      ]
     }
   ]
 }
