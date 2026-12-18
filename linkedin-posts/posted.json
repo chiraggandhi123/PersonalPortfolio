@@ -387,6 +387,13 @@
       "notes": [
         "04-rag/09-hybrid-search-strategies.md"
       ]
+    },
+    {
+      "day": 56,
+      "date": "2026-12-18",
+      "notes": [
+        "04-rag/10-query-enhancement.md"
+      ]
     }
   ]
 }
