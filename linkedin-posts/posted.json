@@ -394,6 +394,13 @@
       "notes": [
         "04-rag/10-query-enhancement.md"
       ]
+    },
+    {
+      "day": 57,
+      "date": "2026-12-19",
+      "notes": [
+        "04-rag/11-multi-modal-rag.md"
+      ]
     }
   ]
 }
