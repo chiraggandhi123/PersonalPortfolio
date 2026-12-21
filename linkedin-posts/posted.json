@@ -408,6 +408,13 @@
       "notes": [
         "04-rag/12-ai-agents-agentic-ai.md"
       ]
+    },
+    {
+      "day": 59,
+      "date": "2026-12-21",
+      "notes": [
+        "04-rag/13-updated-langchain.md"
+      ]
     }
   ]
 }
