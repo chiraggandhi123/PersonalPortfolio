@@ -415,6 +415,13 @@
       "notes": [
         "04-rag/13-updated-langchain.md"
       ]
+    },
+    {
+      "day": 60,
+      "date": "2026-12-22",
+      "notes": [
+        "04-rag/14-langgraph-basics.md"
+      ]
     }
   ]
 }
