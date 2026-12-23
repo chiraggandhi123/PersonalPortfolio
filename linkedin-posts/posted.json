@@ -422,6 +422,13 @@
       "notes": [
         "04-rag/14-langgraph-basics.md"
       ]
+    },
+    {
+      "day": 61,
+      "date": "2026-12-23",
+      "notes": [
+        "04-rag/15-langchain-vs-langgraph-vs-langsmith-vs-langflow.md"
+      ]
     }
   ]
 }
