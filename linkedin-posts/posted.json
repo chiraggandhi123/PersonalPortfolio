@@ -429,6 +429,13 @@
       "notes": [
         "04-rag/15-langchain-vs-langgraph-vs-langsmith-vs-langflow.md"
       ]
+    },
+    {
+      "day": 62,
+      "date": "2026-12-24",
+      "notes": [
+        "04-rag/16-agents-architecture.md"
+      ]
     }
   ]
 }
