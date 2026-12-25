@@ -436,6 +436,13 @@
       "notes": [
         "04-rag/16-agents-architecture.md"
       ]
+    },
+    {
+      "day": 63,
+      "date": "2026-12-25",
+      "notes": [
+        "04-rag/17-agentic-rag.md"
+      ]
     }
   ]
 }
