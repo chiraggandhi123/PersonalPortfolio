@@ -450,6 +450,13 @@
       "notes": [
         "04-rag/18-autonomous-rag.md"
       ]
+    },
+    {
+      "day": 65,
+      "date": "2026-12-27",
+      "notes": [
+        "04-rag/19-multi-agent-rags.md"
+      ]
     }
   ]
 }
