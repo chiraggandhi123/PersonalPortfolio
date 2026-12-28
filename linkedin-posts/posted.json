@@ -457,6 +457,13 @@
       "notes": [
         "04-rag/19-multi-agent-rags.md"
       ]
+    },
+    {
+      "day": 66,
+      "date": "2026-12-28",
+      "notes": [
+        "04-rag/20-corrective-rag.md"
+      ]
     }
   ]
 }
