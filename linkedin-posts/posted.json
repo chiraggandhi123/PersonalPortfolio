@@ -464,6 +464,13 @@
       "notes": [
         "04-rag/20-corrective-rag.md"
       ]
+    },
+    {
+      "day": 67,
+      "date": "2026-12-29",
+      "notes": [
+        "04-rag/21-adaptive-rag-self-rag.md"
+      ]
     }
   ]
 }
