@@ -471,6 +471,13 @@
       "notes": [
         "04-rag/21-adaptive-rag-self-rag.md"
       ]
+    },
+    {
+      "day": 68,
+      "date": "2026-12-30",
+      "notes": [
+        "04-rag/22-rag-with-persistent-memory.md"
+      ]
     }
   ]
 }
