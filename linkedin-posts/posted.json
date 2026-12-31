@@ -478,6 +478,13 @@
       "notes": [
         "04-rag/22-rag-with-persistent-memory.md"
       ]
+    },
+    {
+      "day": 69,
+      "date": "2026-12-31",
+      "notes": [
+        "04-rag/23-cache-rag-with-langgraph.md"
+      ]
     }
   ]
 }
