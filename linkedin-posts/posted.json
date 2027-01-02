@@ -492,6 +492,13 @@
       "notes": [
         "04-rag/24-vectorless-rag-with-pageindex.md"
       ]
+    },
+    {
+      "day": 71,
+      "date": "2027-01-02",
+      "notes": [
+        "04-rag/25-guardrails.md"
+      ]
     }
   ]
 }
